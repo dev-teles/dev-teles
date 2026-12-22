@@ -1,36 +1,58 @@
-<div align="center">
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=dev-teles.dev-teles&left_text=visitas" alt="Contador de visitas">
 
-# Lucas Teles
-**Desenvolvedor Full-Stack | Engenharia de Software | Infraestrutura & Suporte de TI**
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Oi!+👋;Eu+sou+o+Lucas+Teles!" alt="Oi! Eu sou o Lucas Teles!">
+</h1>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-teles-rj/)
+<h3 align="center">Desenvolvedor full-stack de Cabo Frio, RJ 🇧🇷</h3>
 
-</div>
+<br>
 
----
+<p align="center">🔭 Estou trabalhando em <b>um sistema web de controle de estoque</b></p>
+<p align="center">🌱 Estou estudando <b>Engenharia de Software</b></p>
+<p align="center">💬 Me pergunte sobre <b>React, TypeScript, Laravel ou infraestrutura de TI</b></p>
 
-### Sobre mim
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-teles-rj/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-Estudante de **Engenharia de Software**, com experiência em **suporte de TI e infraestrutura**. Desenvolvo sistemas web e desktop para problemas que conheço de perto: abertura de chamados, controle de estoque e auditoria de materiais. No projeto mais recente, trabalho com API em Laravel e interface em React e TypeScript.
+<hr>
 
----
+<h2 align="center">⚒️ Linguagens, frameworks e ferramentas ⚒️</h2>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,php,laravel,nodejs,express,python" alt="TypeScript, JavaScript, React, Tailwind CSS, PHP, Laravel, Node.js, Express e Python"><br>
+  <img src="https://skillicons.dev/icons?i=html,css,vite,mysql,mongodb,sqlite,git,java,spring" alt="HTML, CSS, Vite, MySQL, MongoDB, SQLite, Git, Java e Spring Boot">
+</p>
 
-### Stack Tecnológica
+<br>
+<hr>
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Back-end** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Front-end** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Banco de Dados & Ferramentas** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+<h2 align="center">🚀 Projetos 🚀</h2>
+<br>
+<p align="center">🤖 <b><a href="https://github.com/dev-teles/gemini-simulator">Gemini Simulator</a></b><br>Chat com IA ligado à API do Google Gemini, em React e Node.js</p>
+<p align="center">📦 <b><a href="https://github.com/dev-teles/sistema-gerenciamento-de-materiais">Gestão de Materiais</a></b><br>Check-list diário que aponta faltas e sobras no estoque, em Python</p>
+<p align="center">🔐 <b><a href="https://github.com/dev-teles/sistema-login-jwt">Autenticação com JWT</a></b><br>Login com senha protegida e rotas privadas por token, em Node.js</p>
+<p align="center">🎫 <b><a href="https://github.com/dev-teles/totem-autoatendimento">Totem de Autoatendimento</a></b><br>Abre chamados de suporte e imprime o ticket</p>
 
----
+<br>
+<hr>
 
-### Projetos em Destaque
+<h2 align="center">🐍 Minhas contribuições 🐍</h2>
+<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-teles/dev-teles/output/cobrinha-escura.svg">
+    <img src="https://raw.githubusercontent.com/dev-teles/dev-teles/output/cobrinha.svg" alt="Cobrinha percorrendo o gráfico das minhas contribuições">
+  </picture>
+</p>
 
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| **Controle de Estoque de TI** | Aplicação web para entradas e saídas de itens, reservas, equipamentos por patrimônio e histórico de movimentações. | `Laravel` `MySQL` `React` `TypeScript` `Tailwind CSS` |
-| **[Totem de Autoatendimento](https://github.com/dev-teles/totem-autoatendimento)** | Aplicação desktop para abertura de chamados de suporte em terminal, com validação dos dados e impressão do ticket em impressora térmica. | `Java` `JavaFX` `Spring Boot` `JPA/Hibernate` `MySQL` |
-| **[Sistema de Autenticação JWT](https://github.com/dev-teles/sistema-login-jwt)** | Aplicação full-stack de autenticação e controle de sessão com criptografia de senhas (`bcrypt`) e rotas privadas protegidas via middleware. | `Node.js` `Express` `MongoDB` `JWT` |
-| **[Gemini Simulator](https://github.com/dev-teles/gemini-simulator)** | Aplicação full-stack em arquitetura *Client-Server* integrada à API do Google Gemini para chat interativo com IA. | `React` `Node.js` `Express` `Gemini API` |
-| **[Gestão de Materiais](https://github.com/dev-teles/sistema-gerenciamento-de-materiais)** | Sistema desktop para controle de inventário, auditoria diária via *check-lists* e geração de relatórios analíticos e gráficos. | `Python` `SQLite3` `Matplotlib` `NumPy` |
+<br>
+<hr>
+
+<h2 align="center">⚡ Estatísticas ⚡</h2>
+<br>
+<p align="center">
+  <img width="390" src="https://streak-stats.demolab.com/?user=dev-teles&theme=react&border_radius=10&locale=pt_BR" alt="Total de contribuições e sequência de dias">
+  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-teles&layout=compact&theme=react&border_radius=10&locale=pt-br&langs_count=8" alt="Linguagens que mais uso">
+</p>
