@@ -1,45 +1,65 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=dev-teles.dev-teles&left_text=visitas" alt="Contador de visitas">
+<img width="100%" src="assets/onda-topo.svg" alt="">
 
-<h1 align="center">
-  <img src="assets/nome.svg" alt="Oi! Eu sou o Lucas Teles!">
-</h1>
+<p align="center">
+  <img src="assets/nome.svg" alt="Oi, eu sou o Lucas Teles, desenvolvedor full-stack de Cabo Frio, RJ">
+</p>
 
-<h3 align="center">Desenvolvedor full-stack de Cabo Frio, RJ 🇧🇷</h3>
-
-<br>
-
-<p align="center">🔭 Estou trabalhando em <b>um sistema web de controle de estoque</b></p>
-<p align="center">🌱 Estou estudando <b>Engenharia de Software</b></p>
-<p align="center">💬 Me pergunte sobre <b>React, TypeScript, Laravel ou infraestrutura de TI</b></p>
+<p align="center">
+  Estudo Engenharia de Software e trabalho com suporte de TI.<br>
+  Crio aplicações web e desktop para problemas do dia a dia.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-teles-rj/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-<hr>
+<h3 align="center">Principais habilidades</h3>
 
-<h2 align="center">⚒️ Linguagens, frameworks e ferramentas ⚒️</h2>
-<br>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,php,laravel,nodejs,express,python" alt="TypeScript, JavaScript, React, Tailwind CSS, PHP, Laravel, Node.js, Express e Python"><br>
-  <img src="https://skillicons.dev/icons?i=html,css,vite,mysql,mongodb,sqlite,git,java,spring" alt="HTML, CSS, Vite, MySQL, MongoDB, SQLite, Git, Java e Spring Boot">
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel">
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
 </p>
 
-<br>
-<hr>
+<h3 align="center">Linguagens e ferramentas</h3>
 
-<h2 align="center">🚀 Projetos 🚀</h2>
-<br>
-<p align="center">🤖 <b><a href="https://github.com/dev-teles/gemini-simulator">Gemini Simulator</a></b><br>Chat com IA ligado à API do Google Gemini, em React e Node.js</p>
-<p align="center">📦 <b><a href="https://github.com/dev-teles/sistema-gerenciamento-de-materiais">Gestão de Materiais</a></b><br>Check-list diário que aponta faltas e sobras no estoque, em Python</p>
-<p align="center">🔐 <b><a href="https://github.com/dev-teles/sistema-login-jwt">Autenticação com JWT</a></b><br>Login com senha protegida e rotas privadas por token, em Node.js</p>
-<p align="center">🎫 <b><a href="https://github.com/dev-teles/totem-autoatendimento">Totem de Autoatendimento</a></b><br>Abre chamados de suporte e imprime o ticket</p>
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=ts" height="40" alt=""><br><sub>TypeScript</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=js" height="40" alt=""><br><sub>JavaScript</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=react" height="40" alt=""><br><sub>React</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=tailwind" height="40" alt=""><br><sub>Tailwind</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=html" height="40" alt=""><br><sub>HTML</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=css" height="40" alt=""><br><sub>CSS</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=php" height="40" alt=""><br><sub>PHP</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=laravel" height="40" alt=""><br><sub>Laravel</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=nodejs" height="40" alt=""><br><sub>Node.js</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=express" height="40" alt=""><br><sub>Express</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=python" height="40" alt=""><br><sub>Python</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=mysql" height="40" alt=""><br><sub>MySQL</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=mongodb" height="40" alt=""><br><sub>MongoDB</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=git" height="40" alt=""><br><sub>Git</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=java" height="40" alt=""><br><sub>Java</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=spring" height="40" alt=""><br><sub>Spring</sub></td>
+  </tr>
+</table>
 
-<br>
-<hr>
+<h3 align="center">Projetos</h3>
 
-<h2 align="center">🐍 Minhas contribuições 🐍</h2>
-<br>
+<p align="center"><b><a href="https://github.com/dev-teles/gemini-simulator">Gemini Simulator</a></b><br>Chat com IA ligado à API do Google Gemini, em React e Node.js</p>
+<p align="center"><b><a href="https://github.com/dev-teles/sistema-gerenciamento-de-materiais">Gestão de Materiais</a></b><br>Check-list diário que aponta faltas e sobras no estoque, em Python</p>
+<p align="center"><b><a href="https://github.com/dev-teles/sistema-login-jwt">Autenticação com JWT</a></b><br>Login com senha protegida e rotas privadas por token, em Node.js</p>
+<p align="center"><b><a href="https://github.com/dev-teles/totem-autoatendimento">Totem de Autoatendimento</a></b><br>Abre chamados de suporte e imprime o ticket</p>
+
+<h3 align="center">Minhas contribuições</h3>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-teles/dev-teles/output/cobrinha-escura.svg">
@@ -47,12 +67,9 @@
   </picture>
 </p>
 
-<br>
-<hr>
-
-<h2 align="center">⚡ Estatísticas ⚡</h2>
-<br>
 <p align="center">
-  <img width="390" src="https://streak-stats.demolab.com/?user=dev-teles&theme=react&border_radius=10&locale=pt_BR" alt="Total de contribuições e sequência de dias">
-  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-teles&layout=compact&theme=react&border_radius=10&locale=pt-br&langs_count=8" alt="Linguagens que mais uso">
+  <img width="390" src="https://streak-stats.demolab.com/?user=dev-teles&locale=pt_BR&hide_border=true&background=0D1117&stroke=30363D&ring=2F8FD0&fire=2F8FD0&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=9BC4DF&sideLabels=9BC4DF&dates=8B949E" alt="Total de contribuições e sequência de dias">
+  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-teles&layout=compact&hide_border=true&title_color=9bc4df&text_color=c9d1d9&bg_color=0d1117&locale=pt-br&langs_count=6" alt="Linguagens que mais uso">
 </p>
+
+<img width="100%" src="assets/onda-rodape.svg" alt="">

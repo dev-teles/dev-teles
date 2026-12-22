@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" aria-hidden="true">
+<style>path{fill:#2f8fd0;animation:m 24s linear infinite}.b{animation-duration:36s;animation-direction:reverse}@keyframes m{to{transform:translateX(-1000px)}}@media (prefers-reduced-motion:reduce){path{animation:none}}</style>
+<g transform="rotate(180 500 60)"><path class="b" d="M0 86 q250 -30 500 0 q250 30 500 0 q250 -30 500 0 q250 30 500 0 V-5 H0 Z" opacity=".45"/><path d="M0 66 q250 -26 500 0 q250 26 500 0 q250 -26 500 0 q250 26 500 0 V-5 H0 Z" opacity=".85"/></g>
+</svg>
