@@ -1,7 +1,7 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=dev-teles.dev-teles&left_text=visitas" alt="Contador de visitas">
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Oi!+👋;Eu+sou+o+Lucas+Teles!" alt="Oi! Eu sou o Lucas Teles!">
+  <img src="assets/nome.svg" alt="Oi! Eu sou o Lucas Teles!">
 </h1>
 
 <h3 align="center">Desenvolvedor full-stack de Cabo Frio, RJ 🇧🇷</h3>
